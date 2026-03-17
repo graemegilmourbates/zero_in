@@ -1,4 +1,4 @@
-function [root,info] = modifiedzeroin3040557406(func, Int, params)
+function [root,info] = modifiedzeroin(func, Int, params)
     a=Int.a; b=Int.b;
     TOL=params.func_tol;
 
